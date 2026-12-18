@@ -1,0 +1,51 @@
+
+/* Estilos gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    text-align: center;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #2563eb;
+    color: white;
+    padding: 30px;
+}
+
+/* Conteúdo principal */
+main {
+    padding: 40px 20px;
+}
+
+/* Cartão */
+.card {
+    background: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+/* Botão */
+.button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+}
+
+.button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    color: #666;
+}
